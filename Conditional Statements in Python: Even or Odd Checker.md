@@ -13,6 +13,34 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
+```python
+a = int(input("Enter a number: "))
+
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+
+```
+
 ## Output
 
+**Case 1 (Even number):**
+
+```text
+Enter a number: 4
+EVEN
+
+```
+
+**Case 2 (Odd number):**
+
+```text
+Enter a number: 7
+ODD
+
+```
+
 ## Result
+
+Thus, the Python program to check whether the given number is **even** or **odd** using `if...else` statements was successfully executed and verified.
